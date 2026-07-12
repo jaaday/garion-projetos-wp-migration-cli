@@ -1,4 +1,4 @@
-# Garion Projetos — WordPress Migration CLI
+# Garion Projetos — WP Migration CLI
 
 Scripts de linha de comando para auxiliar migrações de sites WordPress.
 
@@ -30,7 +30,7 @@ Scripts de linha de comando para auxiliar migrações de sites WordPress.
 ## Estrutura
 
 ```
-wordpress-migration-cli/
+wp-migration-cli/
 ├── bin/
 │   ├── export-db.sh
 │   ├── import-db.sh
